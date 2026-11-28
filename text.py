@@ -9,5 +9,6 @@ app = FastAPI()
 
 def home():
     return ("this is fastapi")
+name = "bibhu"
 
 
