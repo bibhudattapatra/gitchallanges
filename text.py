@@ -8,7 +8,7 @@ app = FastAPI()
 @app.get("/")
 
 def home():
-    return ("this is fastapi")
+    return ("this is restapi")
 name = "bibhu"
 
 
