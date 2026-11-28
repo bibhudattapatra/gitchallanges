@@ -2,7 +2,8 @@
 #     print("This is my first api")
 
 # restapi()
-from fastapi import panda
+
+from fastapi import restapi
 
 app = FastAPI()
 @app.get("/")
