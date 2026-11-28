@@ -1,7 +1,7 @@
 # def fast_api():
 #     print("This is my first api")
 
-# fast_api()
+# restapi()
 from fastapi import FastAPI
 
 app = FastAPI()
